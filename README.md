@@ -225,29 +225,34 @@ customer_purchase_analysis/
 ### Page 1: Executive Summary
 - Total Revenue, Orders, Customers
 - Revenue by Country
-- Segment distribution (from RFM)
 
-<img width="1307" height="735" alt="BI_Executive_Summary" src="https://github.com/user-attachments/assets/55dac9f5-1590-4191-9968-5ae290079d64" />
+- Segment distribution (from RFM)
+"C:\Users\satth\Project1\Retail Consumer Analytics\Reports\BI-Customer Segmentation (RFM).png"
+<img width="1283" height="721" alt="BI-Customer Segmentation (RFM)" src="https://github.com/user-attachments/assets/1d40d09c-0f48-4df2-ba3e-119ebd5ef7d4" />
+
 
 ### Page 2: Sales Trends
 - Monthly/Weekly Revenue Trend
 - Top Products Sold
 - Peak Hour Purchases
+  
+<img width="1291" height="718" alt="BI-Sales Performance" src="https://github.com/user-attachments/assets/634c478e-b7c5-4130-ae44-83d09d14ae35" />
 
-<img width="1303" height="735" alt="BI_Sales_Trend" src="https://github.com/user-attachments/assets/d4c3ce85-17ff-478a-acc1-f429e55ad9f8" />
 
 ### Page 3: RFM Customer Segments
 - RFM Cluster Scatter Plots
 - Segment-specific KPIs
+- 
+<img width="1283" height="721" alt="BI-Customer Segmentation (RFM)" src="https://github.com/user-attachments/assets/6a8cdf8a-a9de-47b8-babd-fcc5d4fd34f2" />
 
-<img width="1303" height="733" alt="BI_RFM_Segments" src="https://github.com/user-attachments/assets/3f0de587-21fc-426b-816c-e18db0fe510d" />
 
 ### Page 4: Market Basket Rules
 - Rules Table (A ➡ B)
 - Top Rules by Lift
 - Scatter: Confidence vs Support
+- 
+<img width="1285" height="717" alt="BI-Market BaskeT Analysis" src="https://github.com/user-attachments/assets/faba68c9-5ad4-459a-bdfe-049bc5073a4a" />
 
-<img width="1308" height="733" alt="BI_Market_Basket" src="https://github.com/user-attachments/assets/53433d50-ebad-4201-ad4c-6c9131b29460" />
 
 ---
 
