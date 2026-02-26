@@ -228,7 +228,8 @@ customer_purchase_analysis/
 
 - Segment distribution (from RFM)
 "C:\Users\satth\Project1\Retail Consumer Analytics\Reports\BI-Customer Segmentation (RFM).png"
-<img width="1283" height="721" alt="BI-Customer Segmentation (RFM)" src="https://github.com/user-attachments/assets/1d40d09c-0f48-4df2-ba3e-119ebd5ef7d4" />
+
+<img width="1273" height="723" alt="BI-Executive Summary Overview" src="https://github.com/user-attachments/assets/f939eaf3-0ba3-4365-ad0c-c416c0a6f789" />
 
 
 ### Page 2: Sales Trends
@@ -252,7 +253,6 @@ customer_purchase_analysis/
 - Scatter: Confidence vs Support
 - 
 <img width="1285" height="717" alt="BI-Market BaskeT Analysis" src="https://github.com/user-attachments/assets/faba68c9-5ad4-459a-bdfe-049bc5073a4a" />
-
 
 ---
 
